@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sage + Flynn Letter Club | Six clubs, one mailbox</title>
+<meta name="description" content="Real letters in your real mailbox: faith letters, kids' adventure letters, a story told in letters, mystery by mail, cozy encouragement, and letters as gifts. From Sage + Flynn in Rexburg, Idaho.">
+<style>
+:root{--ink:#1A1A1A;--cream:#F5F0E8;--sage:#8B9A7D;--sage-d:#5f6f52;--taupe:#A8998A;--taupe-d:#6b6258;--paper:#fffdf8}
+*{box-sizing:border-box} html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Lora',Georgia,serif;font-size:20px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:2.5rem} h2{font-size:2rem} h3{font-size:1.35rem} h4{font-size:1.4rem;margin:0 0 .2em}
+p{margin:0 0 1em} a{color:var(--sage-d)}
+.todo{background:#fff3b0;border:3px dashed #b58900;color:#4a3b00;padding:12px 16px;font:700 16px/1.4 Arial,sans-serif;text-align:center}
+nav.top{position:sticky;top:0;z-index:10;background:var(--ink);color:#fff}
+nav.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;padding-top:10px;padding-bottom:10px}
+.logo{font-family:'Playfair Display',Georgia,serif;font-size:1.4rem;color:#fff;text-decoration:none} .logo b{color:var(--sage)}
+nav.top .links{display:flex;gap:4px 14px;flex-wrap:wrap}
+nav.top .links a{color:#e9e3d8;text-decoration:none;font:700 1rem Arial,sans-serif;padding:10px 6px;min-height:44px}
+.hero{padding:48px 0 40px;background:linear-gradient(180deg,#efe8da,var(--cream))}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+.kick{font:700 .8rem/1 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe-d);margin-bottom:12px}
+.lead{font-size:1.25rem}
+.btn{display:block;text-align:center;background:var(--ink);color:#fff!important;text-decoration:none;font:700 1.2rem/1.2 Arial,sans-serif;padding:20px 24px;border-radius:12px;margin:18px 0;min-height:64px;border:3px solid var(--ink)}
+.btn:hover,.btn:focus{background:var(--sage-d);border-color:var(--sage-d)}
+.btn.alt{background:transparent;color:var(--ink)!important}
+.stack{position:relative;height:280px;max-width:420px;margin:0 auto;width:100%}
+.stack .env{position:absolute;width:76%;height:150px;background:#fff;border:3px solid var(--ink);border-radius:8px;padding:14px 16px;font:1rem/1.3 Arial,sans-serif}
+.stack .env:before{content:"";position:absolute;left:0;top:0;width:100%;height:70px;background:linear-gradient(to bottom right,transparent 48.5%,#1A1A1A 48.5% 51.5%,transparent 51.5%) left top/50% 100% no-repeat,linear-gradient(to bottom left,transparent 48.5%,#1A1A1A 48.5% 51.5%,transparent 51.5%) right top/50% 100% no-repeat}
+.e1{left:0;top:120px;transform:rotate(-5deg);box-shadow:5px 5px 0 var(--sage)} .e2{left:12%;top:60px;transform:rotate(3deg);background:#fbf7ef!important;box-shadow:5px 5px 0 var(--taupe)} .e3{left:24%;top:0;transform:rotate(-1deg);box-shadow:5px 5px 0 var(--sage-d)}
+.stack .env span{position:absolute;right:12px;bottom:10px;font:italic 1.1rem Lora,serif;color:var(--taupe-d)}
+section{padding:44px 0;border-top:1px solid var(--taupe);scroll-margin-top:90px}
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+.ccard{display:block;background:#fff;border:3px solid var(--ink);border-radius:16px;padding:22px;text-decoration:none;color:var(--ink);box-shadow:6px 6px 0 var(--sage);transition:transform .15s}
+.ccard:hover,.ccard:focus{transform:translate(-2px,-2px)}
+.ccard .kind{font:700 .8rem Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe-d);margin-bottom:8px}
+.ccard .from{font:700 1.1rem Arial,sans-serif;margin:6px 0} .ccard .see{font:700 1rem Arial,sans-serif;color:var(--sage-d)}
+.ico{width:58px;height:58px;color:var(--sage-d);margin-bottom:8px} .ico svg{width:100%;height:100%} .ico.big{width:84px;height:84px;flex:none}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:18px}
+.steps li{counter-increment:s;position:relative;padding:0 0 0 64px;min-height:56px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:var(--sage);color:#fff;font:700 1.4rem/46px Arial,sans-serif;text-align:center}
+.how{background:#fff}
+.club.alt{background:#fbf7ef}
+.chead{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.two{display:grid;gap:8px 28px}
+.tiers{display:grid;gap:18px}
+.tier{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:20px}
+.tier:nth-child(2){border-color:var(--sage-d);box-shadow:5px 5px 0 var(--sage)}
+.tier .price{font:700 2rem/1 Arial,sans-serif;margin:4px 0 8px} .tier .price small{font-size:1rem;font-weight:400}
+.tdesc{font-size:1rem;color:#333}
+table{width:100%;border-collapse:collapse}
+table.terms{font:1.05rem/1.4 Arial,sans-serif} table.terms td{border-top:2px solid var(--cream);padding:9px 2px} table.terms td:last-child{text-align:right;font-weight:700}
+.giftwrap{overflow-x:auto} table.gift{font:1rem/1.4 Arial,sans-serif;min-width:560px;background:#fff;border:3px solid var(--ink)} table.gift th,table.gift td{padding:10px;border-bottom:1px solid var(--cream);text-align:left} table.gift th{background:var(--ink);color:#fff} table.gift small{color:var(--taupe-d)}
+details.sample{margin:22px 0 8px;background:#fff;border:2px solid var(--taupe);border-radius:12px;padding:12px 16px}
+details.sample summary{font:700 1.15rem Arial,sans-serif;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.paper{background:var(--paper);border:1px solid var(--taupe);padding:22px;margin-top:10px;font-size:1.05rem;box-shadow:inset 0 0 40px rgba(168,153,138,.15)}
+.paper .pm{font:700 .8rem Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--taupe-d);border-bottom:2px solid var(--sage);padding-bottom:8px;margin-bottom:14px}
+.paper .sig{font-family:'Caveat',cursive;font-size:2rem;line-height:1} .paper .ps{font-size:.95rem;color:#444} .paper .pn{font:1rem Arial,sans-serif;margin-top:16px;color:var(--taupe-d)}
+.note{font:1rem/1.5 Arial,sans-serif;color:var(--taupe-d)}
+details.faq{background:#fff;border:2px solid var(--taupe);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+details.faq summary{font:700 1.1rem/1.4 Arial,sans-serif;cursor:pointer;min-height:44px} details.faq p{margin:10px 0 0}
+footer{background:var(--ink);color:#e9e3d8;padding:34px 0;font:1rem/1.6 Arial,sans-serif} footer a{color:#cfd8c3}
+@media (min-width:760px){h1{font-size:3.3rem}.hero .wrap{grid-template-columns:1.2fr .8fr}.grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr 1fr}.tiers.n2{grid-template-columns:1fr 1fr}.tiers.n3{grid-template-columns:1fr 1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}.btn{display:inline-block;min-width:340px}}
+@media (min-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media print{body{font-size:14px}nav.top{position:static}.ccard,.tier,.paper,details{break-inside:avoid}section{padding:22px 0}.btn{min-height:0;padding:12px}}
+</style></head><body>
+<nav class="top"><div class="wrap"><a class="logo" href="#top">Sage <b>+</b> Flynn</a><div class="links"><a href="#clubs">The clubs</a><a href="#how">How it works</a><a href="#gifts">Gifts</a><a href="#faq">Questions</a><a href="#join">Waitlist</a></div></div></nav>
+<header class="hero" id="top"><div class="wrap"><div>
+<div class="kick">The Sage + Flynn Letter Club</div>
+<h1>Six ways to get real mail.</h1>
+<p class="lead">A letter that waits on your counter. A story that arrives a chapter at a time. A mystery to solve, an adventure for the kids, a kind word on a hard day. Printed and mailed to your door.</p>
+<a class="btn" href="#clubs">Find your club</a><p class="note">Every price is shown before you join. US addresses only for now.</p></div>
+<div class="stack" aria-hidden="true"><div class="env e1"><span>Dear friend,</span></div><div class="env e2"><span>Ahoy, explorer!</span></div><div class="env e3"><span>Dear you,</span></div></div></div></header>
+
+<section id="clubs"><div class="wrap"><div class="kick">Pick a club</div><h2>Six clubs, one mailbox</h2><p class="lead">Start with one. Add another later. Each club has its own voice, its own look, and a sample letter you can read first.</p>
+<div class="grid"><a class="ccard" href="#faith"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 12h20c4 0 4 3 4 3v37s0-3-4-3H8z M56 12H36c-4 0-4 3-4 3v37s0-3 4-3h20z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div><h3>The Fresh Page Letter Club</h3><div class="kind">Faith & Scripture</div><p>Scripture-centered letters for a gentle start to the month.</p><div class="from">from $7 a month</div><span class="see">See this club &rarr;</span></a><a class="ccard" href="#explorers"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path d="M42 22 36 36 22 42 28 28z" fill="currentColor"/></svg></div><h3>Captain Wren's Explorer Club</h3><div class="kind">Kids' Adventure Letters</div><p>Real letters for kids, from a mapmaker exploring the Misty Isles.</p><div class="from">from $9 a month</div><span class="see">See this club &rarr;</span></a><a class="ccard" href="#willowbend"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M52 8C30 10 16 26 14 48l-4 8 8-4c22-2 38-16 40-44z M14 48 36 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div><h3>The Willow Bend Letters</h3><div class="kind">A Story in Letters</div><p>A story told in two letters a month, for a year.</p><div class="from">from $14 a month</div><span class="see">See this club &rarr;</span></a><a class="ccard" href="#mysteries"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M39 39 56 56" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></div><h3>The Postmark Mysteries</h3><div class="kind">Mystery by Mail</div><p>A new case every three months, solved one clue at a time.</p><div class="from">from $10 a month</div><span class="see">See this club &rarr;</span></a><a class="ccard" href="#cozy"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 24h34v16a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z M46 28h4a6 6 0 0 1 0 14h-4 M22 8c-3 4 3 6 0 10 M32 8c-3 4 3 6 0 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div><h3>Dear You: The Cozy Letter Club</h3><div class="kind">Cozy Encouragement</div><p>A small, kind letter for the days that feel heavy.</p><div class="from">from $6 a month</div><span class="see">See this club &rarr;</span></a><a class="ccard" href="#gifts"><div class="ico"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="26" width="44" height="28" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><rect x="8" y="18" width="48" height="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 18v36M32 18c-8-12-18-6-12 0M32 18c8-12 18-6 12 0" fill="none" stroke="currentColor" stroke-width="3"/></svg></div><h3>Letters as Gifts</h3><div class="kind">Gift a Letter Club</div><p>Give any club for 3, 6 or 12 months. They'll open it every month.</p><div class="from">from $19 for 3 months</div><span class="see">See this club &rarr;</span></a></div></div></section>
+
+<section class="how" id="how"><div class="wrap"><div class="kick">Simple on purpose</div><h2>How it works</h2>
+<ol class="steps"><li><b>Choose a club and a tier.</b> Pay monthly, every three months (about 10% off), or yearly (about 17% off).</li><li><b>We print and mail it.</b> Each letter is written ahead of time, then printed in color and mailed First-Class by a professional print-and-mail service, such as Lob or PostGrid. Names and addresses are filled in automatically, so every letter is made for you.</li><li><b>Open your mailbox.</b> Read, cut, color, solve, keep. There is nothing to download and no app.</li></ol>
+</div></section>
+
+<section class="club" id="faith"><div class="wrap">
+<div class="chead"><div class="ico big"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 12h20c4 0 4 3 4 3v37s0-3-4-3H8z M56 12H36c-4 0-4 3-4 3v37s0-3 4-3h20z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div><div><div class="kick">Faith & Scripture</div><h2>The Fresh Page Letter Club</h2><p class="lead">Scripture-centered letters for a gentle start to the month.</p></div></div>
+<div class="two"><div><h3>Who it's for</h3><p>For readers of the Bible who want one calm moment a month. Written in a warm, plain voice.</p></div><div><h3>What arrives</h3><p>A color letter, one verse (King James Version), three small things to do this week, and cut-out bookmarks and cards.</p></div></div>
+<h3>Choose your tier</h3>
+<div class="tiers n3"><div class="tier"><h4>Pen Pal</h4><div class="price">$7<small> a month</small></div><p class="tdesc">One-page color letter, plus a link to print bookmarks at home</p><table class="terms"><tr><td>Monthly</td><td>$7</td></tr><tr><td>Every 3 months <small>(10% off)</small></td><td>$19</td></tr><tr><td>Yearly <small>(save $15)</small></td><td>$69</td></tr></table></div><div class="tier"><h4>Keepsake</h4><div class="price">$11<small> a month</small></div><p class="tdesc">Four pages: letter, planner, cut-out bookmarks and scripture cards, journaling sheet</p><table class="terms"><tr><td>Monthly</td><td>$11</td></tr><tr><td>Every 3 months <small>(9% off)</small></td><td>$30</td></tr><tr><td>Yearly <small>(save $23)</small></td><td>$109</td></tr></table></div><div class="tier"><h4>Family Table</h4><div class="price">$16<small> a month</small></div><p class="tdesc">Six pages: everything in Keepsake plus a kids' activity page and a family night card</p><table class="terms"><tr><td>Monthly</td><td>$16</td></tr><tr><td>Every 3 months <small>(10% off)</small></td><td>$43</td></tr><tr><td>Yearly <small>(save $33)</small></td><td>$159</td></tr></table></div></div>
+<details class="sample"><summary>Read a sample letter</summary><div class="paper"><div class="pm">The Fresh Page Letter Club &middot; January 2027 &middot; A Fresh Page</div>
+<p>Dear friend,</p>
+<p>This is the very first letter, and I'm so glad it found your mailbox. Most of what reaches us now glows, buzzes, or wants something from us. This doesn't. It can sit on your kitchen counter until you have five quiet minutes.</p>
+<p>January feels like a blank page, doesn't it? If last year didn't end the way you hoped, I want you to hear this plainly: you are allowed to begin again, and you don't have to begin perfectly. You only have to begin.</p>
+<p><i>&ldquo;Come unto me, all ye that labour and are heavy laden, and I will give you rest.&rdquo;</i> &mdash; Matthew 11:28 (KJV)</p>
+<p>Three small things for this week: read a few verses, write one honest sentence about how you're really doing, and mail one real note to someone who would be glad to get it. That's the whole assignment.</p>
+<p>With warmth,<br><b>Shannon</b></p><p class="pn">Sample letter. Printed copy: <a href="sample-letter-faith.pdf">download the PDF</a>.</p></div></details>
+<p class="note">January 2027: &ldquo;A Fresh Page.&rdquo; Not affiliated with The Church of Jesus Christ of Latter-day Saints.</p>
+<a class="btn" href="mailto:shannon@sageandflynn.com?subject=Waitlist%3A%20The%20Fresh%20Page%20Letter%20Club&body=Please%20add%20me%20to%20the%20waitlist%20for%20The%20Fresh%20Page%20Letter%20Club.%0A%0AMy%20name%3A%0AMy%20email%3A%0ATier%20I%27m%20interested%20in%20%28Pen%20Pal%2C%20Keepsake%2C%20Family%20Table%29%3A%0AMonthly%2C%20every%203%20months%2C%20or%20yearly%3A%0A%0ANo%20payment%20is%20taken%20by%20joining%20the%20waitlist." data-club="faith">Join the waitlist</a><p class="note">No payment is taken. We will email you when the first letters open.</p>
+</div></section><section class="club alt" id="explorers"><div class="wrap">
+<div class="chead"><div class="ico big"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path d="M42 22 36 36 22 42 28 28z" fill="currentColor"/></svg></div><div><div class="kick">Kids' Adventure Letters</div><h2>Captain Wren's Explorer Club</h2><p class="lead">Real letters for kids, from a mapmaker exploring the Misty Isles.</p></div></div>
+<div class="two"><div><h3>Who it's for</h3><p>For kids about 6 to 10 who love to get their very own mail. Each letter has the child's name on it.</p></div><div><h3>What arrives</h3><p>A letter from Captain Wren about a new island, a puzzle or map to solve, and a &ldquo;write back to Wren&rdquo; page to draw on.</p></div></div>
+<h3>Choose your tier</h3>
+<div class="tiers n2"><div class="tier"><h4>Scout</h4><div class="price">$9<small> a month</small></div><p class="tdesc">Two pages: Captain Wren's letter and one puzzle page</p><table class="terms"><tr><td>Monthly</td><td>$9</td></tr><tr><td>Every 3 months <small>(11% off)</small></td><td>$24</td></tr><tr><td>Yearly <small>(save $19)</small></td><td>$89</td></tr></table></div><div class="tier"><h4>Adventurer</h4><div class="price">$14<small> a month</small></div><p class="tdesc">Four pages: letter, island map puzzle, cut-out explorer badge and bookmark, drawing page</p><table class="terms"><tr><td>Monthly</td><td>$14</td></tr><tr><td>Every 3 months <small>(10% off)</small></td><td>$38</td></tr><tr><td>Yearly <small>(save $29)</small></td><td>$139</td></tr></table></div></div>
+<details class="sample"><summary>Read a sample letter</summary><div class="paper"><div class="pm">Captain Wren's Explorer Club &middot; Letter 1 &middot; The Island of Echoes</div>
+<p>Dear Explorer [Child's Name],</p>
+<p>Ahoy! This is Captain Wren, writing to you from a very wobbly rowboat at the edge of the Misty Isles. I'm a mapmaker, which means my job is to go where the map runs out and then draw what I find. Today I found you. You are officially my newest explorer.</p>
+<p>Here is our mission. Long ago, a mapmaker broke the Silver Compass into twelve pieces and hid one on each island. Together we are going to find them, one island a month.</p>
+<p>This month we visit the <b>Island of Echoes</b>. Everything you say there comes back a little bit different. I shouted &ldquo;Hello!&rdquo; and the island answered, &ldquo;Hello, explorer!&rdquo; I think it was being friendly. Or it has very good manners.</p>
+<p>The first compass piece is hiding somewhere on the map inside this packet. To find it, solve the puzzle: count the palm trees, add the number of rocks, and follow that many steps north.</p>
+<p>Keep your pencil handy. Explorers who draw what they see always notice more.</p>
+<p style="margin-bottom:0">Steady as she goes,</p><div class="sig">Captain Wren</div>
+<div class="ps">P.S. Next month: the island where it rains upside down. Pack a very large umbrella.</div><p class="pn">Sample letter. Printed copy: <a href="sample-letter-explorers.pdf">download the PDF</a>.</p></div></details>
+<p class="note">Letters are written ahead of time and printed with your child's name. Captain Wren does not write back to each child.</p>
+<a class="btn" href="mailto:shannon@sageandflynn.com?subject=Waitlist%3A%20Captain%20Wren%27s%20Explorer%20Club&body=Please%20add%20me%20to%20the%20waitlist%20for%20Captain%20Wren%27s%20Explorer%20Club.%0A%0AMy%20name%3A%0AMy%20email%3A%0ATier%20I%27m%20interested%20in%20%28Scout%2C%20Adventurer%29%3A%0AMonthly%2C%20every%203%20months%2C%20or%20yearly%3A%0A%0ANo%20payment%20is%20taken%20by%20joining%20the%20waitlist." data-club="explorers">Join the waitlist</a><p class="note">No payment is taken. We will email you when the first letters open.</p>
+</div></section><section class="club" id="willowbend"><div class="wrap">
+<div class="chead"><div class="ico big"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M52 8C30 10 16 26 14 48l-4 8 8-4c22-2 38-16 40-44z M14 48 36 26" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg></div><div><div class="kick">A Story in Letters</div><h2>The Willow Bend Letters</h2><p class="lead">A story told in two letters a month, for a year.</p></div></div>
+<div class="two"><div><h3>Who it's for</h3><p>For readers who love historical fiction and a good slow story. A work of fiction, start to finish.</p></div><div><h3>What arrives</h3><p>Two letters a month from two sisters in the fictional town of Willow Bend, Idaho, 1927, plus small found pieces: a map, a recipe, a clipping.</p></div></div>
+<h3>Choose your tier</h3>
+<div class="tiers n2"><div class="tier"><h4>Letters Only</h4><div class="price">$14<small> a month</small></div><p class="tdesc">Two 2-page letters a month</p><table class="terms"><tr><td>Monthly</td><td>$14</td></tr><tr><td>Every 3 months <small>(10% off)</small></td><td>$38</td></tr><tr><td>Yearly <small>(save $29)</small></td><td>$139</td></tr></table></div><div class="tier"><h4>Letters + Keepsakes</h4><div class="price">$19<small> a month</small></div><p class="tdesc">Two 4-page packets a month with a map, clippings and a recipe card</p><table class="terms"><tr><td>Monthly</td><td>$19</td></tr><tr><td>Every 3 months <small>(11% off)</small></td><td>$51</td></tr><tr><td>Yearly <small>(save $39)</small></td><td>$189</td></tr></table></div></div>
+<details class="sample"><summary>Read a sample letter</summary><div class="paper"><div class="pm">The Willow Bend Letters &middot; Letter 1 of 24 &middot; April 1927</div>
+<p>Willow Bend, Idaho<br>April 4, 1927</p>
+<p>Dear Ada,</p>
+<p>The train had barely pulled away when Mama set your place at supper anyway, then looked at the empty chair and laughed at herself until she cried a little. Papa pretended not to see. I pretended not to see Papa pretending.</p>
+<p>The house is too quiet without you. Do you know I miss you practicing your scales at six in the morning? I never thought I would say it, and you may not repeat it.</p>
+<p>There is news, though. The creek rose over the lower road on Thursday, and Mr. Hale's wagon sat in it all afternoon with the horse looking more embarrassed than the man. Miss Pruitt says school will not be let out for it, which I think is unfair of her.</p>
+<p>I found something in the loft while hunting for your winter coat: a tin box with your name on the lid, tied with blue string. I have not opened it. I want it known that I have not opened it. Tell me whether I may.</p>
+<p>Write soon and tell me everything about the nursing school. Is it as grand as you hoped? Are the other girls kind?</p>
+<p style="margin-bottom:0">Your loving sister,</p><div class="sig">June</div>
+<div class="ps">P.S. This letter is a work of fiction. Willow Bend, the Whitcomb family and everyone in these letters are invented.</div><p class="pn">Sample letter. Printed copy: <a href="sample-letter-willowbend.pdf">download the PDF</a>.</p></div></details>
+<p class="note">Everyone begins at letter one. The full story is 24 letters over 12 months.</p>
+<a class="btn" href="mailto:shannon@sageandflynn.com?subject=Waitlist%3A%20The%20Willow%20Bend%20Letters&body=Please%20add%20me%20to%20the%20waitlist%20for%20The%20Willow%20Bend%20Letters.%0A%0AMy%20name%3A%0AMy%20email%3A%0ATier%20I%27m%20interested%20in%20%28Letters%20Only%2C%20Letters%20%2B%20Keepsakes%29%3A%0AMonthly%2C%20every%203%20months%2C%20or%20yearly%3A%0A%0ANo%20payment%20is%20taken%20by%20joining%20the%20waitlist." data-club="willowbend">Join the waitlist</a><p class="note">No payment is taken. We will email you when the first letters open.</p>
+</div></section><section class="club alt" id="mysteries"><div class="wrap">
+<div class="chead"><div class="ico big"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="27" cy="27" r="16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M39 39 56 56" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></div><div><div class="kick">Mystery by Mail</div><h2>The Postmark Mysteries</h2><p class="lead">A new case every three months, solved one clue at a time.</p></div></div>
+<div class="two"><div><h3>Who it's for</h3><p>For puzzle lovers, teens and grown-ups. Detectives wanted.</p></div><div><h3>What arrives</h3><p>A case file from Inspector Pell: a letter, a suspect sheet, a clue to decode. The solution letter closes every case.</p></div></div>
+<h3>Choose your tier</h3>
+<div class="tiers n2"><div class="tier"><h4>Case File</h4><div class="price">$10<small> a month</small></div><p class="tdesc">Four pages: letter, suspect sheet, clue, notes page</p><table class="terms"><tr><td>Monthly</td><td>$10</td></tr><tr><td>Every 3 months <small>(10% off)</small></td><td>$27</td></tr><tr><td>Yearly <small>(save $21)</small></td><td>$99</td></tr></table></div><div class="tier"><h4>Detective Deluxe</h4><div class="price">$15<small> a month</small></div><p class="tdesc">Six pages: everything in Case File plus an evidence page and a code wheel to cut out</p><table class="terms"><tr><td>Monthly</td><td>$15</td></tr><tr><td>Every 3 months <small>(11% off)</small></td><td>$40</td></tr><tr><td>Yearly <small>(save $31)</small></td><td>$149</td></tr></table></div></div>
+<details class="sample"><summary>Read a sample letter</summary><div class="paper"><div class="pm">The Postmark Mysteries &middot; Case 1 &middot; Letter 1 of 3 &middot; The Missing Lamp</div>
+<p>Dear Detective [Name],</p>
+<p>I wouldn't write if I weren't stuck. Three nights ago the great brass lamp disappeared from the top of Gull Rock Lighthouse. The door was locked from the inside. The keeper swears he never left the stairs. The only thing in the lamp room was a single wet footprint.</p>
+<p>I have three suspects:</p>
+<p style="margin:0 0 .3em .3in"><b>1. Mr. Alder, the keeper.</b> Says he was asleep. His boots were dry.<br><b>2. Miss Finch, the supply boat captain.</b> Says she was in town. Her boat was seen at the dock at dawn.<br><b>3. Dr. Rook, the visiting clockmaker.</b> Says he was repairing the tower clock. His hands were wet.</p>
+<p>The first clue is in this packet: a note found under the lamp stand. It looks like nonsense, but I think it's a simple code. Every letter has been moved one step forward in the alphabet. The note reads:</p>
+<p style="text-align:center;font-family:monospace;letter-spacing:.12em;font-size:15pt;margin:.3em 0 .6em">UIF MBNQ JT OPU BU TFB</p>
+<p>Decode it, write your guess about who did it on the suspect sheet, and keep it safe. The next letter will bring a second clue. The one after that will tell you whether you were right.</p>
+<p style="margin-bottom:0">Yours in suspicion,</p><div class="sig">Inspector Pell</div>
+<div class="ps">P.S. This is a work of fiction. All people and places are invented.</div><p class="pn">Sample letter. Printed copy: <a href="sample-letter-mysteries.pdf">download the PDF</a>.</p></div></details>
+<p class="note">Each case runs three letters. Case one begins in January 2027.</p>
+<a class="btn" href="mailto:shannon@sageandflynn.com?subject=Waitlist%3A%20The%20Postmark%20Mysteries&body=Please%20add%20me%20to%20the%20waitlist%20for%20The%20Postmark%20Mysteries.%0A%0AMy%20name%3A%0AMy%20email%3A%0ATier%20I%27m%20interested%20in%20%28Case%20File%2C%20Detective%20Deluxe%29%3A%0AMonthly%2C%20every%203%20months%2C%20or%20yearly%3A%0A%0ANo%20payment%20is%20taken%20by%20joining%20the%20waitlist." data-club="mysteries">Join the waitlist</a><p class="note">No payment is taken. We will email you when the first letters open.</p>
+</div></section><section class="club" id="cozy"><div class="wrap">
+<div class="chead"><div class="ico big"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 24h34v16a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14z M46 28h4a6 6 0 0 1 0 14h-4 M22 8c-3 4 3 6 0 10 M32 8c-3 4 3 6 0 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div><div><div class="kick">Cozy Encouragement</div><h2>Dear You: The Cozy Letter Club</h2><p class="lead">A small, kind letter for the days that feel heavy.</p></div></div>
+<div class="two"><div><h3>Who it's for</h3><p>For anyone who could use a gentle note in the mailbox. No faith content, just warmth.</p></div><div><h3>What arrives</h3><p>A short encouraging letter, a tea-and-blanket ritual card, a gratitude page, and a page to color.</p></div></div>
+<h3>Choose your tier</h3>
+<div class="tiers n2"><div class="tier"><h4>Cozy Note</h4><div class="price">$6<small> a month</small></div><p class="tdesc">One-page color letter</p><table class="terms"><tr><td>Monthly</td><td>$6</td></tr><tr><td>Every 3 months <small>(11% off)</small></td><td>$16</td></tr><tr><td>Yearly <small>(save $13)</small></td><td>$59</td></tr></table></div><div class="tier"><h4>Cozy Packet</h4><div class="price">$10<small> a month</small></div><p class="tdesc">Four pages: letter, ritual card, gratitude page, coloring page</p><table class="terms"><tr><td>Monthly</td><td>$10</td></tr><tr><td>Every 3 months <small>(10% off)</small></td><td>$27</td></tr><tr><td>Yearly <small>(save $21)</small></td><td>$99</td></tr></table></div></div>
+<details class="sample"><summary>Read a sample letter</summary><div class="paper"><div class="pm">Dear You: The Cozy Letter Club &middot; January 2027 &middot; Small Comforts</div>
+<p>Dear you,</p>
+<p>I don't know what kind of week you've had. Maybe it was lovely. Maybe it was one of those weeks where you held it together all day and fell apart in the car. Either way, I'm glad this letter found you, and I want you to know that you don't have to do anything with it. Just read it with something warm in your hands.</p>
+<p>January can be quiet and gray, so this month's letter is about small comforts. Not big goals. Little ones, the kind that fit in an ordinary Tuesday:</p>
+<p style="margin:0 0 .5em .3in">A blanket that is only for sitting.<br>One song you never skip.<br>A cup of something hot, finished while it is still hot.<br>Five minutes by a window.</p>
+<p>That's it. That's the whole list. You get to add your own on the little card tucked inside.</p>
+<p>And here is the thing I most want to say. You are allowed to rest before everything is done. You are allowed to be tired and still be doing fine.</p>
+<p>Be gentle with yourself this month. I'll be here next month with another letter.</p>
+<p style="margin-bottom:0">Warmly,</p><div class="sig">Shannon</div>
+<div class="ps">P.S. If you ever want to write back, my address is on the envelope.</div><p class="pn">Sample letter. Printed copy: <a href="sample-letter-cozy.pdf">download the PDF</a>.</p></div></details>
+<p class="note">Great as a gift for someone who has had a hard season.</p>
+<a class="btn" href="mailto:shannon@sageandflynn.com?subject=Waitlist%3A%20Dear%20You%3A%20The%20Cozy%20Letter%20Club&body=Please%20add%20me%20to%20the%20waitlist%20for%20Dear%20You%3A%20The%20Cozy%20Letter%20Club.%0A%0AMy%20name%3A%0AMy%20email%3A%0ATier%20I%27m%20interested%20in%20%28Cozy%20Note%2C%20Cozy%20Packet%29%3A%0AMonthly%2C%20every%203%20months%2C%20or%20yearly%3A%0A%0ANo%20payment%20is%20taken%20by%20joining%20the%20waitlist." data-club="cozy">Join the waitlist</a><p class="note">No payment is taken. We will email you when the first letters open.</p>
+</div></section><section class="club alt" id="gifts"><div class="wrap">
+<div class="chead"><div class="ico big"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="26" width="44" height="28" rx="2" fill="none" stroke="currentColor" stroke-width="3"/><rect x="8" y="18" width="48" height="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 18v36M32 18c-8-12-18-6-12 0M32 18c8-12 18-6 12 0" fill="none" stroke="currentColor" stroke-width="3"/></svg></div><div><div class="kick">Gift a Letter Club</div><h2>Letters as Gifts</h2><p class="lead">Give any club for 3, 6 or 12 months. They'll open it every month.</p></div></div>
+<div class="two"><div><h3>Who it's for</h3><p>For birthdays, new babies, hard seasons, long distance, and grandparents far away.</p></div><div><h3>What arrives</h3><p>A welcome letter tells the recipient who gave the gift (you can add a personal note), then the club begins.</p></div></div>
+<h3>Gift prices</h3>
+<div class="giftwrap"><table class="gift"><thead><tr><th>Club and tier</th><th>3 months</th><th>6 months</th><th>12 months</th></tr></thead><tbody><tr><td>The Fresh Page Letter Club <small>Pen Pal</small></td><td>$19</td><td>$40</td><td>$69</td></tr><tr><td>The Fresh Page Letter Club <small>Keepsake</small></td><td>$30</td><td>$63</td><td>$109</td></tr><tr><td>The Fresh Page Letter Club <small>Family Table</small></td><td>$43</td><td>$91</td><td>$159</td></tr><tr><td>Captain Wren's Explorer Club <small>Scout</small></td><td>$24</td><td>$51</td><td>$89</td></tr><tr><td>Captain Wren's Explorer Club <small>Adventurer</small></td><td>$38</td><td>$80</td><td>$139</td></tr><tr><td>The Willow Bend Letters <small>Letters Only</small></td><td>$38</td><td>$80</td><td>$139</td></tr><tr><td>The Willow Bend Letters <small>Letters + Keepsakes</small></td><td>$51</td><td>$108</td><td>$189</td></tr><tr><td>The Postmark Mysteries <small>Case File</small></td><td>$27</td><td>$57</td><td>$99</td></tr><tr><td>The Postmark Mysteries <small>Detective Deluxe</small></td><td>$40</td><td>$86</td><td>$149</td></tr><tr><td>Dear You: The Cozy Letter Club <small>Cozy Note</small></td><td>$16</td><td>$34</td><td>$59</td></tr><tr><td>Dear You: The Cozy Letter Club <small>Cozy Packet</small></td><td>$27</td><td>$57</td><td>$99</td></tr></tbody></table></div><p class="note">3 and 12 month prices match the quarterly and yearly prices. 6 months is about 5% off the monthly price. A gift welcome letter is mailed to the recipient at no extra charge.</p>
+<details class="sample"><summary>Read a sample letter</summary><div class="paper"><div class="pm">Letters as Gifts &middot; A gift is on its way</div>
+<p>Dear [Recipient's Name],</p>
+<p>Somebody was thinking of you.</p>
+<p><b>[Giver's Name]</b> has given you a subscription to <b>[Club name]</b>, and starting this month a real letter will arrive in your mailbox. No app to open and nothing to sign up for. Just paper, in your hand, made for you.</p>
+<p>Here is what [Giver's Name] wanted you to know:</p>
+<p style="margin:0 .3in .7em;font-style:italic;border-left:4px solid #8B9A7D;padding-left:.18in">[Personal gift note appears here, up to 300 characters.]</p>
+<p>Your first club letter will arrive soon. It will come from a small independent business in Rexburg, Idaho, and every letter is printed and mailed for you. There is nothing for you to pay. If you ever want to pause, switch to a different club, or send a thank-you to [Giver's Name], just write to the address below.</p>
+<p>We hope the mail is the best part of your month.</p>
+<p style="margin-bottom:0">With warmth,</p><div class="sig">Sage + Flynn</div>
+<div class="ps">Sage + Flynn, 20 W 1st S #2, Rexburg, ID 83440</div><p class="pn">Sample letter. Printed copy: <a href="sample-letter-gifts.pdf">download the PDF</a>.</p></div></details>
+<p class="note">Pick the club and tier above, then choose how many months. Prices are in the gift table below.</p>
+<a class="btn" href="mailto:shannon@sageandflynn.com?subject=Waitlist%3A%20Letters%20as%20Gifts&body=Please%20add%20me%20to%20the%20waitlist%20for%20Letters%20as%20Gifts.%0A%0AMy%20name%3A%0AMy%20email%3A%0ATier%20I%27m%20interested%20in%20%28any%20club%29%3A%0AMonthly%2C%20every%203%20months%2C%20or%20yearly%3A%0A%0ANo%20payment%20is%20taken%20by%20joining%20the%20waitlist." data-club="gifts">Join the waitlist</a><p class="note">No payment is taken. We will email you when the first letters open.</p>
+</div></section>
+
+<section id="faq"><div class="wrap"><h2>Good to know</h2>
+<details class="faq" open><summary>What kind of paper is it?</summary><p>Letters are printed in color on standard letter-size paper and mailed in a plain white envelope. Packets are meant to be read, cut, written on, and kept.</p></details>
+<details class="faq"><summary>When does my first letter arrive?</summary><p>We are building the waitlist now. Letters will be printed and mailed once a month, and the first letters are the January 2027 letters. We will email you the exact mail date when the waitlist opens.</p></details>
+<details class="faq"><summary>Can I cancel?</summary><p>Cancel anytime before your next mailing.</p></details>
+<details class="faq"><summary>Can I join more than one club?</summary><p>Yes. Many people will want a faith letter and a cozy letter, or a story for them and an adventure for the kids.</p></details>
+<details class="faq"><summary>Is this from the Church?</summary><p>No. Sage + Flynn is an independent small business in Rexburg, Idaho. We are not affiliated with, endorsed by, or sponsored by The Church of Jesus Christ of Latter-day Saints. Scripture quotations are from the public-domain King James Version.</p></details></div></section>
+
+<section id="join" class="how"><div class="wrap"><h2>Join the waitlist</h2><p class="lead">We are not mailing yet. Tell us which club you want and we'll email you when the first letters open. Joining the waitlist costs nothing and takes no payment. The prices above are what you'll be asked to pay later.</p>
+<a class="btn" href="mailto:shannon@sageandflynn.com?subject=Waitlist%3A%20The%20Sage%20%2B%20Flynn%20Letter%20Club&body=Please%20add%20me%20to%20the%20waitlist%20for%20The%20Sage%20%2B%20Flynn%20Letter%20Club.%0A%0AMy%20name%3A%0AMy%20email%3A%0ATier%20I%27m%20interested%20in%20%28any%20club%29%3A%0AMonthly%2C%20every%203%20months%2C%20or%20yearly%3A%0A%0ANo%20payment%20is%20taken%20by%20joining%20the%20waitlist." id="join-link">Join the waitlist</a><p class="note">This opens an email to us. Tell us which club and tier you want. No payment is taken.</p></div></section>
+
+<footer><div class="wrap"><div class="logo" style="color:#fff">Sage <b>+</b> Flynn</div><p>20 W 1st S #2, Rexburg, ID 83440</p><p>Sage + Flynn is an independent small business. Not affiliated with, endorsed by, or sponsored by The Church of Jesus Christ of Latter-day Saints.</p><p><a href="https://sageandflynn.com">sageandflynn.com</a></p></div></footer>
+</body></html>
